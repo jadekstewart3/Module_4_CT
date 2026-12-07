@@ -1,0 +1,25 @@
+import static java.lang.Math.PI;
+import static java.lang.Math.pow;
+import static java.lang.Math.hypot;
+
+public class Cone extends Shape {
+  private final double radius;
+  private final double height;
+
+  public Cone(double radius, double height){
+    this.radius = radius;
+    this.height = height;
+  }
+
+  @Override
+  public double surfaceArea(){
+    double baseArea = PI * radius * radius;
+    double lateralArea = PI * radius * hypot(radius, height);
+    return baseArea + lateralArea;
+  }
+
+  @Override 
+  public double volume(){
+    return (1.0 / 3.0) * PI * pow(radius, 2) * height;
+  }
+}
