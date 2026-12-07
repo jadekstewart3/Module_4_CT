@@ -16,14 +16,3 @@ public class ShapeArray{
     }
   }
 }
-
-
-
-
-
-
-
-
-
-
-  
