@@ -19,4 +19,9 @@ public class Cylinder extends Shape{
   public double volume(){
     return PI * pow(radius, 2) * height;
   }
+
+  @Override
+  public String toString() {
+    return "Cylinder: \n" + super.toString();
+  }
 }

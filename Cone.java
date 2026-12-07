@@ -22,4 +22,9 @@ public class Cone extends Shape {
   public double volume(){
     return (1.0 / 3.0) * PI * pow(radius, 2) * height;
   }
+
+  @Override
+  public String toString(){
+    return "Cone: \n" + super.toString();
+  }
 }

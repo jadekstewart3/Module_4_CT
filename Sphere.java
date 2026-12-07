@@ -17,4 +17,9 @@ public class Sphere extends Shape {
   public double volume(){
     return (4.0 / 3.0) * PI * pow(radius, 3);
   }
+
+  @Override
+  public String toString() {
+    return "Sphere: \n" + super.toString();
+  }
 }
