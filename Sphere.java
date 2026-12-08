@@ -7,6 +7,7 @@ public class Sphere extends Shape {
 
   // Stores the sphere radius used in calculations.
   public Sphere(double radius){
+    validateDimensions(radius);
     this.radius = radius;
   }
 

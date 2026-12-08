@@ -9,6 +9,8 @@ public class Cone extends Shape {
 
   // Stores dimensions used for area and volume calculations.
   public Cone(double radius, double height){
+    validateDimensions(radius);
+    validateDimensions(height);
     this.radius = radius;
     this.height = height;
   }
